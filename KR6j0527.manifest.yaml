@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR6j0527/v1
+canonical_location: https://kanripo.org/bkk/KR6j0527/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 十天儀軌
+  identifiers:
+    alt_id:
+    - T21n1296
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1296.xml
+    old_id: T21n1296
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0527_000.yaml, hash: 'sha256:759e44aadc9dabb7b3d8ce2e4d613a1cc216310a872000487f8e12f0871cc881'}
+  - {seq: 1, filename: KR6j0527_001.yaml, hash: 'sha256:749a0e6b780ef18bb9c7c9fb90ae90e1c42430770c0f0a921fe9959dc1a2b848'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0527_001.markers.yaml, hash: 'sha256:b62ce8bb9113d613dc19ebce2a8c2ecb0e8432fab691b8a0838deea0c1cecd1d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0527_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 646
+  label: 十天儀軌
+  type: juan
+  level: 1
+hash: sha256:1cced188e572736eb36fa7a12dd3c8504327ddfe57e0e51b7a5fdb55f58101a1
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: T
