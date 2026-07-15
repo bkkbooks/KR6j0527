@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0527/v1
 canonical_location: https://kanripo.org/bkk/KR6j0527/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 十天儀軌
   identifiers:
@@ -17,10 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6j0527_000.yaml, hash: 'sha256:759e44aadc9dabb7b3d8ce2e4d613a1cc216310a872000487f8e12f0871cc881'}
-  - {seq: 1, filename: KR6j0527_001.yaml, hash: 'sha256:def5ecc2b348c718f9a2b6cd253e95646ba3c3ed5ba2d1f82906ca2eefe97908'}
+  - {seq: 1, filename: KR6j0527_001.yaml, hash: 'sha256:749a0e6b780ef18bb9c7c9fb90ae90e1c42430770c0f0a921fe9959dc1a2b848'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0527_000.markers.yaml, hash: 'sha256:dad4f1b6ac83651f7d4802bdc83ff2bb4e0dd6d52cbfbe9b5bfa2350339b5391'}
-  - {seq: 1, role: markers, filename: assets/KR6j0527_001.markers.yaml, hash: 'sha256:e9c67b57a81b448fe6536a3008432b6765e9b96db604494b2a68fe4f6a174cec'}
+  - {seq: 1, role: markers, filename: assets/KR6j0527_001.markers.yaml, hash: 'sha256:51af35be5ed71f5851084f51961d75c50deb009e3e6571df399e98d03f701827'}
 table_of_contents:
 - ref:
     seq: 1
@@ -32,6 +32,9 @@ table_of_contents:
   label: 十天儀軌
   type: juan
   level: 1
-hash: sha256:fb7c277bb743253abe3dd2369b241d0de837c8a141622ba08196e443b1fc08e5
+hash: sha256:bcfc64958a8fb4540a90e9f95baa57b343157fe373b803323fd5131d2b7e88da
 editions:
 - short: T
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
